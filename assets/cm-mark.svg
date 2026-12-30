@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Candidate Matrix Pro CM mark">
+  <defs>
+    <radialGradient id="cm-bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0" stop-color="#102033"/>
+      <stop offset="1" stop-color="#060c16"/>
+    </radialGradient>
+    <linearGradient id="cm-cyan" x1="0.15" y1="0.85" x2="0.85" y2="0.15">
+      <stop offset="0" stop-color="#17c8ef"/>
+      <stop offset="0.55" stop-color="#22e3ff"/>
+      <stop offset="1" stop-color="#39f3ff"/>
+    </linearGradient>
+    <filter id="cm-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="40" y="40" width="432" height="432" rx="108" fill="url(#cm-bg)" stroke="#1d3049" stroke-width="10"/>
+  <path d="M 338 180 A 136 136 0 1 0 338 376" fill="none" stroke="#eef6ff" stroke-width="52"/>
+  <path d="M 262 144 A 136 136 0 0 1 345 176" fill="none" stroke="url(#cm-cyan)" stroke-width="52" filter="url(#cm-glow)"/>
+  <path d="M 190 356 L 190 214 L 270 318 L 350 214 L 350 356" fill="none" stroke="#eef6ff" stroke-width="48" stroke-linejoin="round" stroke-linecap="square"/>
+  <path d="M 244 332 L 408 168" fill="none" stroke="url(#cm-cyan)" stroke-width="46" stroke-linecap="round" filter="url(#cm-glow)"/>
+  <path d="M 354 142 L 432 126 L 420 206 Z" fill="url(#cm-cyan)" filter="url(#cm-glow)"/>
+</svg>
