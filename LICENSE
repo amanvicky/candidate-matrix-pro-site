@@ -11,3 +11,8 @@ device-bound; tampering, sharing, or bypassing licence checks terminates
 the licence immediately.
 
 Ownership of all intellectual property remains solely with Aman Elugam.
+
+Tamper protection: modifying code, licence checks, or integrity files
+locks premium features, wipes the stored licence key, and blocks exports
+until an official build is reinstalled and re-licensed. User data is
+never deleted by tamper protection.
